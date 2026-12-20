@@ -1,0 +1,7 @@
+build/
+build-*/
+*.aof
+*.kvs
+*.kvs.tmp
+.vscode/
+.idea/
