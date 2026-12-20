@@ -4,6 +4,8 @@
 
 **A Redis-compatible in-memory database, written from scratch in modern C++17.**
 
+![KVStore answering the official redis-cli, with redis-benchmark results](docs/kvstore.png)
+
 KVStore speaks the real Redis wire protocol (RESP2), so the official `redis-cli` and `redis-benchmark` talk to it directly. One epoll event loop serves many clients at once, with pipelining, key expiry, lists, hashes, publish/subscribe, an append-only log plus snapshots for durability, and LRU eviction under a memory limit.
 
 ```
